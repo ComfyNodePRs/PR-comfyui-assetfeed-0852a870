@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-assetfeed"
+description = "ComfyUI nodes for the AssetFeed API: OCR (image to text) and AI text check."
+version = "0.1.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/assetfeed/comfyui-assetfeed"
+Documentation = "https://assetfeed.com/models"
+
+[tool.comfy]
+PublisherId = "assetfeed"
+DisplayName = "AssetFeed"
+Icon = ""

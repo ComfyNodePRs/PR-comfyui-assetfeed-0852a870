@@ -1,0 +1,1 @@
+# No extra packages: the nodes use the standard library plus numpy and Pillow, which ComfyUI already installs.
