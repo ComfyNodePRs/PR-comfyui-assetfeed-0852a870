@@ -23,7 +23,7 @@ The key is read from the environment only and is never stored in the workflow.
 
 ## Network use
 
-AssetFeed OCR sends the input images (as PNG) to `https://api.assetfeed.com`. AssetFeed AI Text Check sends the text. Nothing else is sent. API errors (401 key rejected, 402 not enough credits, 429 rate limit) show up as the node error.
+AssetFeed OCR sends the input images (as PNG) to `https://api.assetfeed.com`. AssetFeed AI Text Check sends the text. Nothing else is sent. Data handling follows https://assetfeed.com/inference-data-policy. OCR requests paid with free-plan credits may be stored for up to 24 months and used to train AssetFeed models (section 3). AI text checks made with an API key are not stored and not used for training (section 4). API errors (401 key rejected, 402 not enough credits, 429 rate limit) show up as the node error.
 
 ## Tests
 
